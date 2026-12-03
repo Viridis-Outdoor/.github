@@ -8,5 +8,5 @@ for every repository.
 - Change a file here only when an issue asks for it; a change applies to every repository at once.
 - A repository that adds its own issue forms stops using the ones here, so say so in the pull request when you add
   a form to another repository.
-- The working rules for this organization are in the private `hq` repository. Start sessions from the workspace
-  folder that holds `hq`, so those rules load.
+- The working rules for this organization are in the private `handbook` repository. Start sessions from the workspace
+  folder that holds `handbook`, so those rules load.
