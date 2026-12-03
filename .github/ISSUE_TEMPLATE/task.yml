@@ -1,0 +1,43 @@
+name: Task
+description: A piece of work for a person or an agent, with a clear finish line
+labels: ["type:feature"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should exist or be true when this is finished, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Files, docs and decisions to read first. What has been tried or ruled out.
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: Checks someone else can observe, one per line.
+    validations:
+      required: true
+  - type: textarea
+    id: verify
+    attributes:
+      label: How it will be verified
+      description: Commands to run, pages to open, or what a reviewer should look at.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Out of scope
+      description: What this task should leave alone.
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Needs approval before work starts
+      options:
+        - label: Costs money
+        - label: Publishes or sends something outside the organization
+        - label: Deletes or overwrites data
