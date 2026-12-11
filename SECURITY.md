@@ -4,8 +4,9 @@
 
 Please do not open a public issue for a security problem.
 
-- If the affected repository offers **Report a vulnerability** under its Security tab, use that.
-- Otherwise, contact an owner of this organization privately.
+- Use **Report a vulnerability** on this repository's Security tab:
+  <https://github.com/Viridis-Outdoor/.github/security/advisories/new>. Only the organization's owners see the report.
+- If the affected repository has its own **Report a vulnerability** button, that works too.
 
 Say what you found, where, and how to reproduce it. You will get a reply within five working days.
 
