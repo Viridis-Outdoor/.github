@@ -13,15 +13,16 @@ both.
 1. Create a branch from `main` named `<type>/<short-topic>`, for example `feat/plant-search` or `fix/sync-dry-run`.
    Types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `ci`, `research`, `plan`.
 2. Keep the change to one topic. A second topic is a second branch.
-3. Write commit messages as Conventional Commits: `<type>: <what changed>`, in the imperative, 72 characters at
-   most. Say why in the body when it is not obvious.
+3. Write commit messages as Conventional Commits: `<type>(<optional scope>): <what changed>`, in the imperative, 72
+   characters at most. Types are the branch types plus `build`, `perf` and `style`. Say why in the body when it is
+   not obvious.
 4. Run the repository's checks before pushing. The README names the command.
 5. Open a pull request and fill in the template. Link the issue with `Closes #<number>`.
 
 ## Review and merge
 
-- Every pull request is reviewed by a person before it is merged. Nobody merges their own work unreviewed, and an
-  agent never merges.
+- Every pull request is reviewed by a person before it is merged. Nobody merges their own work unreviewed. An agent
+  merges only a pull request a person has approved, and only when that person has allowed it to.
 - Checks must pass before a merge. Fix a failing check; do not skip it.
 - Pull requests are squash-merged, so `main` has one commit per change.
 - Nothing is pushed straight to `main`.
