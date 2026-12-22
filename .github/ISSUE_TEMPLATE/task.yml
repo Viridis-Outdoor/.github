@@ -1,11 +1,12 @@
 name: Task
 description: A piece of work for a person or an agent, with a clear finish line
+type: Task
 body:
   - type: textarea
     id: goal
     attributes:
       label: Goal
-      description: What should exist or be true when this is finished, and why it matters. Add one `type:` label after opening.
+      description: What should exist or be true when this is finished, and why it matters.
     validations:
       required: true
   - type: textarea
