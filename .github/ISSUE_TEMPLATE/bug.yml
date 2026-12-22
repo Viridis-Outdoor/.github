@@ -1,6 +1,6 @@
 name: Bug
 description: Something that worked, or should work, and does not
-labels: ["type:bug"]
+type: Bug
 body:
   - type: textarea
     id: what
