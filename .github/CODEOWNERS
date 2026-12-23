@@ -1,7 +1,1 @@
-*                   @Viridis-Outdoor/maintainers
-
-# Rules, hooks and automation: a change here changes what every agent does.
-/AGENTS.md          @Viridis-Outdoor/maintainers
-/.claude/           @Viridis-Outdoor/maintainers
-/.github/           @Viridis-Outdoor/maintainers
-/scripts/           @Viridis-Outdoor/maintainers
+* @Viridis-Outdoor/maintainers

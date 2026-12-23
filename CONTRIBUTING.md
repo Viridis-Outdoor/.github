@@ -5,7 +5,8 @@ both.
 
 ## Before you start
 
-- Work from an issue. It says what "done" means and how that will be checked. If there is no issue, open one first.
+- Work from an issue or a written brief. It says what "done" means and how that will be checked. If there is neither, open an
+  issue first.
 - Read the repository's `AGENTS.md` and `README.md`. `AGENTS.md` holds the rules an agent must follow.
 
 ## Making a change
@@ -17,7 +18,7 @@ both.
    characters at most. Types are the branch types plus `build`, `perf` and `style`. Say why in the body when it is
    not obvious.
 4. Run the repository's checks before pushing. The README names the command.
-5. Open a pull request and fill in the template. Link the issue with `Closes #<number>`.
+5. Open a pull request and fill in the template. Link the issue with `Closes #<number>`, or name the brief.
 
 ## Review and merge
 

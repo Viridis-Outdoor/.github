@@ -18,7 +18,7 @@ A repository that adds its own issue forms replaces all of these defaults, so co
 
 ## Check
 
-There is nothing to build or test here. Run `handbook/scripts/drift.py --here` before opening a pull request.
+There is nothing to build or test here. The checks before a pull request are in the private `handbook` repository.
 
 ## Credits
 
