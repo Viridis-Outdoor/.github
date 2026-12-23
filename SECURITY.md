@@ -16,7 +16,7 @@ If a password, token or key is committed or pasted somewhere it should not be:
 
 1. Treat it as compromised. Rotate it first; removing it from history comes second.
 2. Tell an organization owner.
-3. Record what was rotated and when in the repository that uses it.
+3. Record what was rotated and when in the organization's key list.
 
 ## Practices in this organization
 
